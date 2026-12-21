@@ -45,7 +45,7 @@ tests = [
 ]
 dev = [
     "dvc-objects[tests]",
-    "mypy==1.19.1",
+    "mypy==2.5.0",
 ]
 
 [tool.setuptools.packages.find]
